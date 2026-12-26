@@ -1,0 +1,13 @@
+<script type="module">
+    import { createRenderer, presets } from "https://esm.sh/hazeglow@0.6.1/core";
+
+    const canvas = document.getElementById("canvas");
+    const renderer = createRenderer(canvas);
+
+    if (renderer) {
+        renderer.resize(1600, 900);
+        renderer.render(presets.dusk, 0);
+    }
+</script>
+
+<canvas id="canvas"></canvas>

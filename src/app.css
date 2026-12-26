@@ -1,0 +1,26 @@
+@import "@fontsource/nunito/300.css";
+@import "@fontsource/nunito/400.css";
+
+:root {
+    --color-background: #0a0f1f;
+    --color-font-primary-dark: #0E1428;
+    --color-font-primary-light: #EEF2FF;
+    --color-font-accent: #C9A6FF;
+    --color-font-secondary: #9AA5C4;
+    --color-font-accent-secondary: #C0267E;
+
+    --font-primary: "Nunito Variable", system-ui, sans-serif;
+}
+
+html, body {
+    padding: 0;
+    margin: 0;
+    background-color: var(--color-background);
+    height: 100dvh;
+    width: 100dvw;
+    font-family: var(--font-primary);
+}
+
+.content{
+    position: relative;
+}
